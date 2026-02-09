@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<style>
+    .main{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+    .card{
+        width: 21%;
+        margin-top: 35px;
+
+    }
+    .card-img-top{
+        width: 150px;
+        height: 150px;
+        margin: auto;
+    }
+</style>
+
+</head>
+<body>
+
+    <h1>hi hello</h1>
+
+     <div class="main" id="a">
+
+     </div>
+    
+   
+        
+   <script>
+         
+
+                  fetch(' https://fakestoreapi.com/products/')
+              
+                    .then(res => res.json())
+                    .then(x => {
+                  
+                           //console.log(x)
+
+                           for(let i of x){
+                               
+                               //console.log(i.image)
+                            //document.getElementById('a').src=i.image;
+                            //document.getElementById('a').innerHTML=i.title;
+
+                            document.getElementById('a').innerHTML+=`
+                            
+                            <div class="card" style="width: 18rem;">
+                            <img id="a" class="card-img-top" src="${i.image}" alt="Card image cap">
+                            <div class="card-body">
+                                <h5 id="b" class="card-title">${i.title}</h5>
+                                <p class="card-text">${i.price}</p>
+                                <a href="#" class="btn btn-primary">Go somewhere</a>
+                            </div>
+                            </div>
+                          
+                              `}
+                            
+        
+                         })
+                
+
+   </script>
+</body>
+</html>

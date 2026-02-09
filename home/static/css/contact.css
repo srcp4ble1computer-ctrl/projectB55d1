@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(222, 193, 155);
+}
+.card-img-top{
+    width: 200px;
+    height: auto;
+    margin: auto;
+    padding-top: 50px;
+
+    
+}
+.card{
+    background-color: rgb(208, 180, 143);
+
+}
+body{
+    background-color: rgb(38, 228, 184);
+    justify-content: space-evenly;
+}
+
+.main{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}

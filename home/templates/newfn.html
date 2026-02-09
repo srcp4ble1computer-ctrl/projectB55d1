@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>hi hello</h1>
+    
+    <!-- <h1 id="a"></h1> -->
+    <!-- <h2 id="b"></h2> -->
+    
+    <!-- 
+        console.log(x.punchline) ivagal moounnennavum script nte ullil ullatha  --> 
+        
+        <!-- document.getElementById('a').innerHTML=x.setup -->
+        <!-- document.getElementById('b').innerHTML=x.punchline --> 
+        
+        <img src="" id="a" alt="">
+
+        <button onclick="myfn()" >new</button>
+
+   <script>
+          function myfn(){
+
+                  fetch(' https://dog.ceo/api/breeds/image/random')
+              
+                    .then(res => res.json())
+                    .then(x => {
+                  
+                        console.log(x)
+                            
+                        document.getElementById('a').src=x.message;
+                            
+                  
+                  
+                })
+                
+            }
+
+            myfn()
+                
+
+   </script>
+</body>
+</html>

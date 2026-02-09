@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(122, 216, 152);
+}
+.img1{
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+}
+.imgprofile{
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+}
+.hr1{
+    height: 30px;
+    color: rgb(2, 0, 2);
+    width: 200px;
+}

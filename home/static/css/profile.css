@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(105, 82, 166);
+}
+.main{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.profile{
+    margin: auto;
+}

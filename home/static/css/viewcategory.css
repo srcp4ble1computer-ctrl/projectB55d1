@@ -1,0 +1,17 @@
+body{
+    background-color: blue;
+
+}
+.main{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.card{
+    width: 21%;
+}
+.card-img{
+    width: 200px; ;
+    height: 200px;
+    margin: auto;
+}

@@ -1,0 +1,15 @@
+.maindiv{
+    background-color: rgb(32, 209, 50);
+    justify-content: center;
+    margin: auto;
+    padding-left: 300px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 3px red ;
+    
+
+}
+.mmm{
+    width: 200px;
+
+}
