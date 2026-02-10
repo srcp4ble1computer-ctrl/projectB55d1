@@ -49,10 +49,10 @@
 
             <a href="/viewproduct/{{i.id}}/" class="btn btn-primary">view</a>
 
-            {% if user.id == i.us.id %}
-              <a href="/editproduct/{{i.id}}/" class="btn btn-warning ">edit</a>
-              <a href="/deleteproduct/{{i.id}}/" class="btn btn-danger">delete</a>
-            {% endif %}
+                {% if user.id == i.us.id %}
+                  <a href="/editproduct/{{i.id}}/" class="btn btn-warning ">edit</a>
+                  <a href="/deleteproduct/{{i.id}}/" class="btn btn-danger">delete</a>
+                {% endif %}
         </div>
     </div>
     
